@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title>Quandian Network Technology icon</title>
+  <defs>
+    <linearGradient id="background" x1="84" y1="70" x2="428" y2="446" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0c5aa6"/>
+      <stop offset="0.55" stop-color="#1398d6"/>
+      <stop offset="1" stop-color="#6fb32c"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="124" y1="338" x2="424" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.2"/>
+      <stop offset="0.35" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.72"/>
+    </linearGradient>
+    <filter id="softShadow" x="0" y="0" width="512" height="512" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#06284d" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="116" fill="#f7fbff"/>
+  <circle cx="256" cy="246" r="180" fill="url(#background)" filter="url(#softShadow)"/>
+  <path
+    d="M125 320c49 54 148 78 241 29 29-15 54-36 73-61"
+    fill="none"
+    stroke="url(#orbit)"
+    stroke-width="34"
+    stroke-linecap="round"
+  />
+  <path
+    d="M95 356c78 65 203 77 306 16 29-17 54-39 74-65"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="18"
+    stroke-linecap="round"
+    opacity="0.7"
+  />
+  <path
+    d="M173 153c31-30 76-47 126-39 77 12 133 77 133 155 0 92-75 164-166 164-90 0-164-73-164-164 0-38 14-77 38-105"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="46"
+    stroke-linecap="round"
+  />
+  <path
+    d="M325 353l66 66"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="52"
+    stroke-linecap="round"
+  />
+  <path
+    d="M213 118c-28 22-42 51-42 82 0 32 14 55 33 74"
+    fill="none"
+    stroke="#0b5a9f"
+    stroke-width="18"
+    stroke-linecap="round"
+    opacity="0.22"
+  />
+</svg>
